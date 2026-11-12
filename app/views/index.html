@@ -1,0 +1,48 @@
+{% extends "layouts/main.html" %}
+
+{% set pageName="Home" %}
+
+{% block content %}
+
+<div class="govuk-grid-row">
+  <div class="govuk-grid-column-two-thirds">
+
+    <span class="govuk-caption-xl">Prototypes</span>
+    <h1 class="govuk-heading-xl">
+      {{ serviceName }}
+    </h1>
+  </div>
+
+  <div class="govuk-grid-column-full">
+    <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th scope="col" class="govuk-table__header" style="width:150px">Version</th>
+          <th scope="col" class="govuk-table__header" style="width:200px">Status</th>
+          <th scope="col" class="govuk-table__header">Description</th>
+        </tr>
+      </thead>
+
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <th scope="row" class="govuk-table__header">
+            <h3 class="govuk-heading-m"><a class="govuk-link--no-visited-state" href="v1/index">Version 1</a></h3>
+          </th>
+          <td class="govuk-table__cell">
+            <strong class="govuk-tag govuk-tag--orange govuk-!-margin-bottom-1">
+              In progress
+            </strong><br>
+            Started 11/11/2026<br>
+            Tested w/c
+          </td>
+          <td class="govuk-table__cell">
+            Initial version for an external user uploading one of the new working context dossiers for a grandfathered registration.
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,76 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Home – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "index"
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <!-- important deadlines panel -->
+      <div class="govuk-panel govuk-panel--interruption">
+        <div class="govuk-panel__body">
+          <table class="govuk-table">
+            <caption class="govuk-table__caption govuk-table__caption--m">
+              Important dates
+            </caption>
+            <thead class="govuk-table__head">
+              <tr class="govuk-table__row">
+                <th scope="col" class="govuk-table__header" style="width:125px; border-bottom-width: 0px"></th>
+                <th scope="col" class="govuk-table__header" style="border-bottom-width: 0px"></th>
+              </tr>
+            </thead>
+
+            <tbody class="govuk-table__body">
+              <tr class="govuk-table__row">
+                <th scope="row" class="govuk-table__header" style="border-bottom-width: 0px">
+                  <strong>27 Oct 2029</strong>
+                </th>
+                <td class="govuk-table__cell" style="border-bottom-width: 0px">
+                  Deadline for registering a new dossier for substances of of more than 1,000 tonnes per year
+                </td>
+              </tr>
+              <tr class="govuk-table__row">
+                <th scope="row" class="govuk-table__header" style="border-bottom-width: 0px">
+                  <strong>27 Oct 2030</strong>
+                </th>
+                <td class="govuk-table__cell" style="border-bottom-width: 0px">
+                  Deadline for registering a new dossier for substances of between 100 and 1,000 tonnes per year
+                </td>
+              </tr>
+              <tr class="govuk-table__row">
+                <th scope="row" class="govuk-table__header" style="border-bottom-width: 0px">
+                  <strong>27 Oct 2031</strong>
+                </th>
+                <td class="govuk-table__cell" style="border-bottom-width: 0px">
+                  Deadline for registering a new dossier for substances of between 1 and 100 tonnes per year
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <h1 class="govuk-heading-l">
+        Heading goes here
+      </h1>
+
+      <p>
+        This is a paragraph of text. It explains in more detail what has happened and wraps across several lines.
+      </p>
+
+      <p>
+        Read more <a href="/path/of/page">about this topic</a>.
+      </p>
+
+    </div>
+  </div>
+
+{% endblock %}
