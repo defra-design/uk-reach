@@ -1,33 +1,114 @@
 {% extends "layouts/main.html" %}
 
 {% block pageTitle %}
-  Content page template – {{ serviceName }} – GOV.UK Prototype Kit
-{% endblock %}
-
-{% block containerStart %}
-  {{ govukBackLink({
-    text: "Back",
-    href: "javascript:window.history.back()"
-  }) }}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
 {% endblock %}
 
 {% block content %}
 
   <div class="govuk-grid-row">
-    <div class="govuk-grid-column-two-thirds">
+    <div class="govuk-grid-column-one-quarter-from-desktop">
+      <aside class="side-column">
+        <h2 class="govuk-heading-m">Filter</h2>
+        {{ govukRadios({
+          classes: "govuk-radios--small",
+          name: "changedName",
+          fieldset: {
+            legend: {
+              text: "Sort by",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--s"
+            }
+          },
+          items: [
+            {
+              value: "relevance",
+              text: "Relevance",
+              checked: true
+            },
+            {
+              value: "substance-name",
+              text: "Substance name"
+            },
+            {
+              value: "cas-number",
+              text: "CAS number"
+            },
+            {
+              value: "ec-number",
+              text: "EC number"
+            }
+          ]
+        }) }}
 
-      <h1 class="govuk-heading-l">
-        Heading goes here
+        <div class="govuk-section-break--l govuk-section-break--visible"></div>
+        <div class="govuk-section-break--l"></div>
+
+        {{ govukCheckboxes({
+          name: "organisation",
+          classes: "govuk-checkboxes--small",
+          fieldset: {
+            legend: {
+              text: "Submission type",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--s"
+            }
+          },
+          items: [
+            {
+              value: "registration",
+              text: "Registration"
+            },
+            {
+              value: "inquiry",
+              text: "Inquiry"
+            },
+            {
+              value: "ppord",
+              text: "PPORD"
+            },
+            {
+              value: "sian",
+              text: "Substance in article notification"
+            },
+            {
+              value: "dur",
+              text: "Downstream user report"
+            },
+            {
+              value: "gf-reg",
+              text: "Grandfathered registration"
+            }
+          ]
+        }) }}
+
+        <div class="govuk-section-break--l govuk-section-break--visible"></div>
+        <div class="govuk-section-break--l"></div>
+        <button type="submit" class="govuk-button" data-module="govuk-button">
+          Apply
+        </button>
+      </aside>
+    </div> <!-- column-one-third -->
+
+    <div class="govuk-grid-column-three-quarters-from-desktop">
+      <h1 class="govuk-heading-xl">
+        Your substances
       </h1>
 
-      <p>
-        This is a paragraph of text. It explains in more detail what has happened and wraps across several lines.
-      </p>
+      <div class="govuk-form-group">
+        <h1 class="govuk-label-wrapper">
+          <label class="govuk-label govuk-label--s" for="search" style="color: #000000">
+            Search for substance details and other submission information
+          </label>
+        </h1>
 
-      <p>
-        Read more <a href="/path/of/page">about this topic</a>.
-      </p>
+        <input class="govuk-input govuk-!-width-three-quarters" id="search" name="search" type="text" style="float: left; margin-right: 20px">
+        <button type="submit" class="govuk-button" data-module="govuk-button">
+          Search
+        </button>
+      </div>
 
+      <h2 class="govuk-heading-m">Displaying 3 substances</h2>
     </div>
   </div>
 

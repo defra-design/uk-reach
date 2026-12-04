@@ -1,4 +1,4 @@
-{% extends "layouts/main.html" %}
+{% extends "layouts/2.html" %}
 
 {% block pageTitle %}
   Home – {{ serviceName }} – GOV.UK Prototype Kit
@@ -15,10 +15,10 @@
     <div class="govuk-grid-column-two-thirds">
 
       <!-- important deadlines panel -->
-      <div class="govuk-panel govuk-panel--interruption">
+      <div class="govuk-panel govuk-panel--interruption"  style="padding: 20px">
         <div class="govuk-panel__body">
           <table class="govuk-table">
-            <caption class="govuk-table__caption govuk-table__caption--m">
+            <caption class="govuk-table__caption govuk-table__caption--m" style="margin-bottom: 0px">
               Important dates
             </caption>
             <thead class="govuk-table__head">
@@ -30,7 +30,7 @@
 
             <tbody class="govuk-table__body">
               <tr class="govuk-table__row">
-                <th scope="row" class="govuk-table__header" style="border-bottom-width: 0px">
+                <th scope="row" class="govuk-table__header" style="width:125px; border-bottom-width: 0px">
                   <strong>27 Oct 2029</strong>
                 </th>
                 <td class="govuk-table__cell" style="border-bottom-width: 0px">
@@ -38,7 +38,7 @@
                 </td>
               </tr>
               <tr class="govuk-table__row">
-                <th scope="row" class="govuk-table__header" style="border-bottom-width: 0px">
+                <th scope="row" class="govuk-table__header" style="width: 125px; border-bottom-width: 0px">
                   <strong>27 Oct 2030</strong>
                 </th>
                 <td class="govuk-table__cell" style="border-bottom-width: 0px">
@@ -58,18 +58,191 @@
         </div>
       </div>
 
-      <h1 class="govuk-heading-l">
-        Heading goes here
+      <!-- search for substance panel -->
+      <div class="govuk-panel govuk-panel--interruption"  style="padding: 20px 20px 0px 20px; background: #f3f3f3" >
+        <div class="govuk-panel__body">
+          <div class="govuk-form-group">
+            <h1 class="govuk-label-wrapper">
+              <label class="govuk-label govuk-label--s" for="search" style="color: #000000">
+                Search for substance details and other submission information
+              </label>
+            </h1>
+
+            <input class="govuk-input govuk-!-width-three-quarters" id="search" name="search" type="text" style="float: left; margin-right: 20px">
+            <button type="submit" class="govuk-button" data-module="govuk-button">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="govuk-heading-xl">
+        Manage substances
       </h1>
+      <h2 class="govuk-heading-m">
+        Status updates
+      </h2>
 
-      <p>
-        This is a paragraph of text. It explains in more detail what has happened and wraps across several lines.
-      </p>
+      <!-- status card -->
+      <div class="govuk-summary-card govuk-!-padding-bottom-0" style="padding: 10px 20px 0px 20px">
+        <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Submission name
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <a href="" class="govuk-link">Ethanol</a>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Status
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <strong class="govuk-tag govuk-tag--blue">
+                NEW
+              </strong>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row" style="border-bottom-width: 0px">
+            <dt class="govuk-summary-list__key govuk-!-padding-bottom-0">
+              Last updated
+            </dt>
+            <dd class="govuk-summary-list__value govuk-!-padding-bottom-0">
+              12 May 2025
+            </dd>
+          </div>
+        </dl>
+      </div> <!-- status card -->
 
-      <p>
-        Read more <a href="/path/of/page">about this topic</a>.
-      </p>
+      <!-- status card -->
+      <div class="govuk-summary-card govuk-!-padding-bottom-0" style="padding: 10px 20px 0px 20px">
+        <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Submission name
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <a href="" class="govuk-link">bromacil-full-lead-with-update</a>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Status
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <strong class="govuk-tag govuk-tag--green">
+                GRANDFATHERED
+              </strong>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row" style="border-bottom-width: 0px">
+            <dt class="govuk-summary-list__key govuk-!-padding-bottom-0">
+              Last updated
+            </dt>
+            <dd class="govuk-summary-list__value govuk-!-padding-bottom-0">
+              12 May 2025
+            </dd>
+          </div>
+        </dl>
+      </div> <!-- status card -->
 
+      <!-- status card -->
+      <div class="govuk-summary-card govuk-!-padding-bottom-0" style="padding: 10px 20px 0px 20px">
+        <dl class="govuk-summary-list">
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Submission name
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <a href="" class="govuk-link">celiprolol-ing</a>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row">
+            <dt class="govuk-summary-list__key">
+              Status
+            </dt>
+            <dd class="govuk-summary-list__value">
+              <strong class="govuk-tag govuk-tag--green">
+                CC PASS
+              </strong>
+            </dd>
+          </div>
+          <div class="govuk-summary-list__row" style="border-bottom-width: 0px">
+            <dt class="govuk-summary-list__key govuk-!-padding-bottom-0">
+              Last updated
+            </dt>
+            <dd class="govuk-summary-list__value govuk-!-padding-bottom-0">
+              12 May 2025
+            </dd>
+          </div>
+        </dl>
+      </div> <!-- status card -->
+
+      <p class="govuk-body"><a href="your-substances" class="govuk-link">View all substances</a></p>
+    </div> <!-- column-two-thirds -->
+
+
+    <!-- one third side with the grey link cards -->
+    <div class="govuk-grid-column-one-third">
+      <!-- register a substance links card -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Register a substance</h2>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a new inquiry</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a registration</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Grandfather an EU REACH registration</a></p>
+        </div>
+      </div>
+
+      <!-- Submit a notification links card -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Submit a notification</h2>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a PPORD notification</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a downstream user report (DUR)</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a substance in articles notification (SIAN)</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a downstream user import notification (DUIN)</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Submit a Northern Ireland notification</a></p>
+        </div>
+      </div>
+
+      <!-- guidance links card -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Guidance</h2>
+          <p class="govuk-body">The following links will open in a new tab</p>
+          <p class="govuk-body"><a href="" class="govuk-link">Notification of status as a GB-based downstream user or distributor under EU REACH (DUIN)</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Fees and charges by the regulator</a></p>
+        </div>
+      </div>
+
+      <!-- share your details links card -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Share your details</h2>
+          <p class="govuk-body"><a href="" class="govuk-link">Act as a Third Party Representative</a></p>
+          <p class="govuk-body"><a href="" class="govuk-link">Get your identifier code</a></p>
+        </div>
+      </div>
+
+      <!-- get help links card -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Get help with UK REACH</h2>
+          <p class="govuk-body">
+            <strong>Email</strong><br>
+            IT support mailbox<br>
+            <a href="" class="govuk-link">ukreachitsupport@defra.gov.uk</a><br>
+            We aim to respond within 24 hours
+          </p>
+          <p class="govuk-body">
+            <strong>For regulatory enquiries</strong>
+            Contact the HSE mailbox<br>
+            <a href="" class="govuk-link">ukreach.clp@hse.gov.uk</a>
+          </p>
+        </div>
+      </div>
     </div>
   </div>
 
