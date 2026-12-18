@@ -1,0 +1,65 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <span class="govuk-caption-l">
+        Update a registration
+      </span>
+      <h1 class="govuk-heading-l">
+        Upload IUCLID file
+      </h1>
+
+      <p class="govuk-body">
+        Upload the IUCLID file with your completed substance information.
+      </p>
+
+      <p class="govuk-body">
+        Before uploading, check you have:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          used the correct working context - see <a href="" class="govuk-link">how to update a registration to comply with UK REACH</a>
+        </li>
+        <li>
+          selected the correct reason for the update - see <a href="" class="govuk-link">how to prepare registration and
+          PPORD dossiers (European Chemicals Agency)</a>
+        </li>
+      </ul>
+
+      <p class="govuk-body">
+        Make sure that the file:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>has the correct reference substance</li>
+        <li>uses the correct working context</li>
+        <li>uses IUCLID version 6 or higher</li>
+        <li>is saved in .iz6 format</li>
+        <li>is less than 100 MB</li>
+        <li>has valid attachments where these need to be provided within the IUCLID file</li>
+      </ul>
+
+      <div class="govuk-form-group">
+        <label class="govuk-label" for="file-upload-1">
+          Upload a file
+        </label>
+        <div class="govuk-file-upload-wrapper" data-module="govuk-file-upload">
+          <input class="govuk-file-upload" id="file-upload-1" name="fileUpload1" type="file">
+        </div>
+      </div>
+
+      <hr class="govuk-section-break govuk-section-break--l">
+      <form action="upload-update-dossier" method="post">
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

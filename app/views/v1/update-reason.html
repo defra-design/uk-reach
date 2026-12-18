@@ -1,0 +1,63 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <span class="govuk-caption-l">
+        Update a registration
+      </span>
+      <h1 class="govuk-heading-l">
+        Reason for update
+      </h1>
+
+      <p class="govuk-body">
+        We ask you to provide a reason for the update in your IUCLID file. We found the following reasons:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>new ATRm dossier</li>
+        <li>change of own tonnage band</li>
+      </ul>
+      <p class="govuk-body">
+        If the reasons are correct, select yes to continue to update the registration.
+      </p>
+      <p class="govuk-body">
+        If the reason is not correct, go back and update the reason in the IUCLID file. You will need to save and upload it again.
+      </p>
+
+      <form action="update-reason" method="post">
+        {% from "govuk/components/radios/macro.njk" import govukRadios %}
+
+        {{ govukRadios({
+          name: "updateReason",
+          fieldset: {
+            legend: {
+              text: "Are the reasons for the update correct?",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--m"
+            }
+          },
+          items: [
+            {
+              value: "Yes",
+              text: "Yes"
+            },
+            {
+              value: "No",
+              text: "No"
+            }
+          ]
+        }) }}
+
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

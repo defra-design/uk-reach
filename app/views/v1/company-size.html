@@ -1,0 +1,58 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <span class="govuk-caption-l">
+        Update a registration
+      </span>
+
+      <form action="company-size" method="post">
+        {% from "govuk/components/radios/macro.njk" import govukRadios %}
+
+        {{ govukRadios({
+          name: "companySize",
+          fieldset: {
+            legend: {
+              text: "What is your company size?",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--l"
+            }
+          },
+          hint: {
+            html: '<p class="govuk-body">The size determines what fee you pay - see
+                      <a href="" class="govuk-link">fees and charges (Health and Safety Executive) (opens in new tab)</a>.</p>'
+          },
+          items: [
+            {
+              value: "Micro entity",
+              text: "Micro entity"
+            },
+            {
+              value: "Small",
+              text: "Small"
+            },
+            {
+              value: "Medium",
+              text: "Medium"
+            },
+            {
+              value: "Large",
+              text: "Large"
+            }
+          ]
+        }) }}
+
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

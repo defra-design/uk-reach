@@ -1,0 +1,210 @@
+{% extends "layouts/2.html" %}
+
+{% block pageTitle %}
+  Comply with UK REACH: submit and manage chemical registrations
+{% endblock %}
+
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "index"
+  }) }}
+{% endblock %}
+
+{% block beforeContent %}
+  {% from "govuk/components/breadcrumbs/macro.njk" import govukBreadcrumbs %}
+
+  {{ govukBreadcrumbs({
+    items: [
+      {
+        text: "Home",
+        href: "#"
+      },
+      {
+        text: "Environment",
+        href: "#"
+      },
+      {
+        text: "Chemical",
+        href: "#"
+      },
+      {
+        text: "UK REACH",
+        href: "#"
+      }
+    ]
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <span class="govuk-caption-xl">
+        Guidance
+      </span>
+      <h1 class="govuk-heading-xl">
+        Comply with UK REACH: submit and manage chemical registrations
+      </h1>
+
+      <!-- intro para -->
+      <p class="govuk-body-lead">
+        You need to register if you want to import or manufacture substances in England, Scotland or Wales of over 1 tonne per year.
+      </p>
+
+      <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+      <dl class="govuk-body dataset-info">
+        <dd>From:</dd>
+        <dt><a href="" class="govuk-link">Department for Environment, Food &amp; Rural Affairs</a></dt>
+        <dd>Published:</dd>
+        <dt>23 September 2015</dt>
+        <dd>Last updated:</dd>
+        <dt>10 October 2025
+          —
+          <a href="" class="govuk-!-display-none-print">
+            See all updates</a>
+        </dt>
+      </dl>
+
+      <!-- email and print buttons -->
+      <div>
+        <div class="gem-c-print-link govuk-!-display-none-print govuk-!-margin-bottom-6" style="display: inline-block; padding-right: 20px;">
+          <button class="govuk-link govuk-body-s gem-c-email-link__button">Get emails about this page</button>
+        </div>
+
+        <div class="gem-c-print-link govuk-!-display-none-print govuk-!-margin-bottom-6" style="display: inline-block">
+          <button class="govuk-link govuk-body-s gem-c-print-link__button">Print this page</button>
+        </div>
+      </div>
+
+      <!-- countries banner -->
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <h2 class="govuk-heading-m">Applies to England, Scotland and Wales</h2>
+        </div>
+      </div>
+
+      <!-- contents -->
+      <nav role="navigation" aria-labelledby="subsection-title">
+        <div id="contents">
+          <p class="govuk-body-s">Contents</p>
+          <ul class="govuk-list toc">
+            <li>- <a href="#who">Who should use this service</a></li>
+            <li>- <a href="#start">Before you start</a></li>
+            <li>- <a href="#help">Get help</a></li>
+          </ul>
+        </div>
+      </nav>
+
+
+      <p class="govuk-body">
+        Use this service to register substances over 1 tonne that you import or manufacture in England, Scotland or Wales. This includes to:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          manage or update an existing registration for a substance that was registered with EU REACH before January 2021
+          - read <a href="" class="govuk-link">how to update a registration to comply with UK REACH</a>
+        </li>
+        <li>
+          register a new substance that was not registered with EU REACH before January 2021 - read
+          <a href="" class="govuk-link">how to register a substance to comply with UK REACH</a>
+        </li>
+        <li>
+          register to join a substance group to start importing or manufacturing a chemical substance
+        </li>
+      </ul>
+
+      <div class="govuk-panel"  style="padding: 20px; background: #f3f3f3; text-align: left">
+        <div class="govuk-panel__body">
+          <p class="govuk-body">
+            The UK has now introduced its alternative transitional registration model to comply with UK REACH.
+          </p>
+          <p class="govuk-body">
+            If you registered a substance with EU REACH before January 2021 you now need to update your registration.
+          </p>
+        </div>
+      </div>
+
+      {% from "govuk/components/button/macro.njk" import govukButton %}
+      {{ govukButton({
+        text: "Start now",
+        href: "sign-in",
+        isStartButton: true
+      }) }}
+
+      <h2 class="govuk-heading-m" id="who">
+        Who should use this service
+      </h2>
+      <p class="govuk-body">
+        The Health and Safety Executive (HSE) has guidance about <a href="" class="govuk-link">who needs to register to
+        comply with UK REACH legislation (HSE)</a>.
+      </p>
+      <p class="govuk-body">
+        You should also use this service to notify us if you:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>
+          use chemicals that are manufactured or imported into England, Scotland or Wales by another legal entity
+        </li>
+        <li>
+          manufacture or import physical objects where a substance is present
+        </li>
+        <li>
+          need an exemption to use a substance in research and development
+        </li>
+      </ul>
+
+      <h2 class="govuk-heading-m" id="start">
+        Before you start
+      </h2>
+      <p class="govuk-body">
+        To use the service you need a:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>Government Gateway account</li>
+        <li>Defra account</li>
+      </ul>
+      <p class="govuk-body">
+        Read the guidance about <a href="" class="govuk-link">how to create an organisation account on the service</a>.
+      </p>
+      <p class="govuk-body">
+        If you are registering a new substance or updating an existing registration you will need to use IUCLID
+        (International Uniform Chemical Information Database), a free software application to record, store and
+        share data on the properties and use of chemical substances.
+      </p>
+      <p class="govuk-body">
+        There are different submission types in IUCLID, known as working contexts, that determine the amount of
+        substance information you need to provide.
+      </p>
+      <p class="govuk-body">
+        For help choosing the right working context, read:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a href="" class="govuk-link">how to update a registration to comply with UK REACH</a></li>
+        <li><a href="" class="govuk-link">how to register to comply with UK REACH</a></li>
+      </ul>
+      <p class="govuk-body">
+        You must:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li><a href="" class="govuk-link">save your file in .iz6 format</a></li>
+        <li><a href="" class="govuk-link">use IUCLID version 6 or later</a></li>
+      </ul>
+      <p class="govuk-body">
+        For help to use IUCLID, read the <a href="" class="govuk-link">IUCLID user manual (IUCLID6)</a>.
+      </p>
+
+      <h2 class="govuk-heading-m" id="help">
+        Get help
+      </h2>
+      <p class="govuk-body">
+        Email: <a href="" class="govuk-link">ukreachitsupport@defra.gov.uk</a>.
+      </p>
+      <p class="govuk-body">
+        We aim to respond within 24 hours.
+      </p>
+
+    </div> <!-- column-two-thirds -->
+  </div>
+
+{% endblock %}

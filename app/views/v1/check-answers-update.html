@@ -1,0 +1,167 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <span class="govuk-caption-l">
+        Update a registration
+      </span>
+      <h1 class="govuk-heading-l">
+        Check your details
+      </h1>
+
+      {% from "govuk/components/back-link/macro.njk" import govukBackLink %}
+      {% from "govuk/components/summary-list/macro.njk" import govukSummaryList %}
+      {% from "govuk/components/button/macro.njk" import govukButton %}
+
+      {{ govukSummaryList({
+        classes: "govuk-!-margin-bottom-9",
+        rows: [
+          {
+            key: {
+              text: "IUCLID file details"
+            },
+            value: {
+              html: "MEMBER_UPDATE_ATRM_Tantalum.i6z<br>
+                      CAS 7440-25-7<br>
+                      EC 231-135-5<br>
+                      Tantalum<br>
+                      Between 1 and 10 tonnes per year"
+            },
+            actions: {
+              items: [
+                {
+                  href: "upload-update-dossier.html",
+                  text: "Change",
+                  visuallyHiddenText: "IUCLID file dossier"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "Test proposal provided"
+            },
+            value: {
+              text: data['testingProposal']
+            },
+            actions: {
+              items: [
+                {
+                  href: "testing-prop.html",
+                  text: "Change",
+                  visuallyHiddenText: "testing proposal provided"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "ECHA final decisions provided"
+            },
+            value: {
+              text: data['echaDecisions']
+            },
+            actions: {
+              items: [
+                {
+                  href: "#",
+                  text: "Change",
+                  visuallyHiddenText: "final decision provided"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "Reason for update"
+            },
+            value: {
+              html: "New ATRm dossier<br>
+                    Change of own tonnage band"
+            },
+            actions: {
+              items: [
+                {
+                  href: "#",
+                  text: "Change",
+                  visuallyHiddenText: "reason for update"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "Payment reference"
+            },
+            value: {
+              text: data['paymentRef']
+            },
+            actions: {
+              items: [
+                {
+                  href: "#",
+                  text: "Change",
+                  visuallyHiddenText: "payment reference"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "Company size"
+            },
+            value: {
+              text: data['companySize']
+            },
+            actions: {
+              items: [
+                {
+                  href: "#",
+                  text: "Change",
+                  visuallyHiddenText: "company size"
+                }
+              ]
+            }
+          },
+          {
+            key: {
+              text: "Update name"
+            },
+            value: {
+              text: data['updateRef']
+            },
+            actions: {
+              items: [
+                {
+                  href: "#",
+                  text: "Change",
+                  visuallyHiddenText: "update name"
+                }
+              ]
+            }
+          }
+        ]
+      }) }}
+
+
+      <p class="govuk-body">
+        By clicking submit you confirm your details are correct.
+      </p>
+
+      <form action="check-answers-update" method="post" novalidate>
+        <input type="hidden" name="answers-checked" value="true">
+
+        {{ govukButton({
+          text: "Submit"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

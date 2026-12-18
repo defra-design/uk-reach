@@ -1,0 +1,49 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block beforeContent %}
+  {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <h1 class="govuk-heading-xl">
+        Update a registration
+      </h1>
+
+      <p class="govuk-body">
+        Do this to update an existing registration either because:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>your circumstances have changed, for example, you increased your tonnage</li>
+        <li>you need to update the registration as part of the alternative transitional registration model (ATRm)</li>
+      </ul>
+
+      <p class="govuk-body">
+        To understand which update applies to you, including help to choose the right working context, read
+        <a href="" class="govuk-link">how to update a registration to comply with UK REACH</a>.
+      </p>
+
+      <p class="govuk-body">
+        Some updates are chargeable. For more information see <a href="" class="govuk-link">fees and charges (Health and Safety Executive)</a>.
+      </p>
+
+      <hr class="govuk-section-break govuk-section-break--l">
+
+      <form action="update-registration" method="post">
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

@@ -1,0 +1,87 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-one-quarter-from-desktop">
+      <aside>
+        <ul class="govuk-list govuk-list--spaced">
+          <li><a href="substance-details-bromacil.html" class="govuk-link govuk-link--no-underline">Substance details</a></li>
+          <li><p class="govuk-body" style="color: #1a65a6"><strong>Substance group</strong></p>
+            <ul class="govuk-list">
+              <li>- <a href="" class="govuk-link govuk-link--no-underline">Registrants</a></li>
+              <li>- <a href="" class="govuk-link govuk-link--no-underline">Inquirers</a></li>
+              <li>- <a href="" class="govuk-link govuk-link--no-underline">Full joint submission</a></li>
+              <li>- <a href="" class="govuk-link govuk-link--no-underline">Intermediates</a></li>
+            </ul>
+          </li>
+        </ul>
+      </aside>
+    </div> <!-- column-one-quarter -->
+
+    <div class="govuk-grid-column-three-quarters-from-desktop">
+      <!-- notification banner -->
+      <div class="govuk-notification-banner" role="region" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+        <div class="govuk-notification-banner__header">
+          <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+            Important
+          </h2>
+        </div>
+        <div class="govuk-notification-banner__content">
+          <p class="govuk-notification-banner__heading">
+            You need to update the registration to continue to comply with UK REACH.
+          </p>
+        </div>
+      </div>
+
+      <span class="govuk-caption-xl">
+        Bromacil
+      </span>
+      <h1 class="govuk-heading-xl">
+        Substance group
+      </h1>
+
+      <p class="govuk-body">
+        CAS 314-40-9<br>
+        EC 206-245-1
+      </p>
+
+      <div class="govuk-grid-row">
+        <div class="govuk-grid-column-two-thirds-from-desktop">
+          <p class="govuk-body">
+            UCD team Atos is part of the <a href="" class="govuk-link">registrants</a> group.
+          </p>
+          <p class="govuk-body">
+            In UK REACH a legal entity with a registration or a successful inquiry belongs to a substance group.
+          </p>
+          <p class="govuk-body">
+            This substance group consists of:
+          </p>
+          <ul class="govuk-list govuk-list--bullet">
+            <li>24 <a href="" class="govuk-link">inquirers</a></li>
+            <li>27 <a href="" class="govuk-link">registrants</a></li>
+            <li>14 registrants in a <a href="" class="govuk-link">full joint submission</a></li>
+            <li>5 registrants in an <a href="" class="govuk-link">intermediates joint submission</a></li>
+          </ul>
+        </div>
+
+        <div class="govuk-grid-column-one-third-from-desktop">
+          <h2 class="govuk-heading-s">
+            Download substance group contact details
+          </h2>
+          <p class="govuk-body">
+            You can <a href="" class="govuk-link">download group contact details as a CSV file</a>.
+          </p>
+          <p class="govuk-body">
+            The contact details are valid only at the time of the download. They get updated as legal entities join the substance group.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+{% endblock %}

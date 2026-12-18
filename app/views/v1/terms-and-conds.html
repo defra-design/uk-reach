@@ -1,0 +1,68 @@
+{% extends "layouts/2.html" %}
+
+{% block pageTitle %}
+  Comply with UK REACH: submit and manage chemical registrations
+{% endblock %}
+
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "index"
+  }) }}
+{% endblock %}
+
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <h1 class="govuk-heading-xl">
+        Terms and conditions and privacy notice for Comply with UK REACH
+      </h1>
+
+      <h2 class="govuk-heading-m">
+        Terms and conditions
+      </h2>
+      <p class="govuk-body">
+        To continue, you need to confirm you've read and accepted the terms and conditions of the service.
+      </p>
+      <p class="govuk-body">
+        You can read our terms and conditions below:
+      </p>
+      <p class="govuk-body">
+        <a href="" class="govuk-link">Terms and conditions (link opens in a new window)</a>
+      </p>
+
+      {% from "govuk/components/checkboxes/macro.njk" import govukCheckboxes %}
+
+      {{ govukCheckboxes({
+        name: "accept",
+        items: [
+          {
+          value: "accept",
+          text: "I have read and accept the terms and conditions"
+          }
+        ]
+      }) }}
+
+
+      <h2 class="govuk-heading-m">
+        Privacy notice
+      </h2>
+      <p class="govuk-body">
+        By continuing to use this service, you agree to our privacy notice.
+      </p>
+      <p class="govuk-body">
+        You can read our privacy notice below:
+      </p>
+      <p class="govuk-body">
+        <a href="" class="govuk-link">privacy notice (link opens in a new window)</a>
+      </p>
+
+      {{ govukButton({
+        href: "home",
+        text: "Continue"
+      }) }}
+    </div> <!-- column-two-thirds -->
+  </div>
+
+{% endblock %}

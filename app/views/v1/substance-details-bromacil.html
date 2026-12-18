@@ -1,0 +1,192 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-one-quarter-from-desktop">
+  <!--     <nav class="sub-nav">
+        <ul class="sub-nav__section">
+          <li class="sub-nav__section-item">
+            <a class="app-subnav__link govuk-link" href="" aria-current="page">
+              Substance details
+            </a>
+          </li>
+          <li class="sub-nav__section-item">
+            <a class="app-subnav__link govuk-link" href="">
+              Substance group
+            </a>
+          </li>
+        </ul>
+      </nav> -->
+
+      <aside>
+        <ul class="govuk-list govuk-list--spaced">
+          <li><p class="govuk-body" style="color: #1a65a6"><strong>Substance details</strong></p></li>
+          <li><a href="substance-group-bromacil.html" class="govuk-link govuk-link--no-underline">Substance group</a></li>
+        </ul>
+      </aside>
+    </div> <!-- column-one-quarter -->
+
+    <div class="govuk-grid-column-three-quarters-from-desktop">
+      <!-- notification banner -->
+      <div class="govuk-notification-banner" role="region" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+        <div class="govuk-notification-banner__header">
+          <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+            Important
+          </h2>
+        </div>
+        <div class="govuk-notification-banner__content">
+          <p class="govuk-notification-banner__heading">
+            You need to update the registration to continue to comply with UK REACH.
+          </p>
+        </div>
+      </div>
+
+      <span class="govuk-caption-xl">
+        Bromacil
+      </span>
+      <h1 class="govuk-heading-xl">
+        Substance details
+      </h1>
+
+      <!-- overview -->
+      <dl class="govuk-summary-list">
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Substance name
+          </dt>
+          <dd class="govuk-summary-list__value">
+            Bromacil
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            CAS number
+          </dt>
+          <dd class="govuk-summary-list__value">
+            314-40-9
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            EC number
+          </dt>
+          <dd class="govuk-summary-list__value">
+            206-245-1
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Molecular formula
+          </dt>
+          <dd class="govuk-summary-list__value">
+            C9H13BrN2O2
+          </dd>
+        </div>
+      </dl>
+
+      <hr class="govuk-section-break govuk-section-break--l">
+      <h2 class="govuk-heading-l">
+        Substance group summary
+      </h2>
+      <dl class="govuk-summary-list">
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Full joint submission's tonnage band
+          </dt>
+          <dd class="govuk-summary-list__value">
+            1 to 10 tonnes per year, physiochemical requirements
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Full lead registrant
+          </dt>
+          <dd class="govuk-summary-list__value">
+            Academy
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Intermediate joint submission's tonnage band
+          </dt>
+          <dd class="govuk-summary-list__value">
+            more than 1 tonne per year, on-site isolated
+          </dd>
+        </div>
+        <div class="govuk-summary-list__row">
+          <dt class="govuk-summary-list__key">
+            Intermediate lead registrant
+          </dt>
+          <dd class="govuk-summary-list__value">
+            National Ltd.
+          </dd>
+        </div>
+      </dl>
+
+      <p class="govuk-body">
+        <a href="substance-group-bromacil.html" class="govuk-link">View more about this substance group</a>
+      </p>
+
+
+      <hr class="govuk-section-break govuk-section-break--l">
+      <h2 class="govuk-heading-l">
+        Your submissions
+      </h2>
+      <div class="govuk-summary-card">
+        <div class="govuk-summary-card__content">
+          <dl class="govuk-summary-list">
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Submission name
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <a href="submission-details-bromacil.html" class="govuk-link">bromacil-full-lead-with-update</a>
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Status
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <strong class="govuk-tag govuk-tag--green">
+                  GRANDFATHERED
+                </strong>
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Type
+              </dt>
+              <dd class="govuk-summary-list__value">
+                Registration
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Last updated
+              </dt>
+              <dd class="govuk-summary-list__value">
+                12 May 2025
+              </dd>
+            </div>
+            <div class="govuk-summary-list__row">
+              <dt class="govuk-summary-list__key">
+                Actions
+              </dt>
+              <dd class="govuk-summary-list__value">
+                <a href="update-registration.html" class="govuk-link">Update the registration</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends "layouts/2.html" %}
+
+{% block pageTitle %}
+  Home – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "index"
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <!-- notification banner -->
+      <div class="govuk-notification-banner" role="region" aria-labelledby="govuk-notification-banner-title" data-module="govuk-notification-banner">
+        <div class="govuk-notification-banner__header">
+          <h2 class="govuk-notification-banner__title" id="govuk-notification-banner-title">
+            Keeping your information secure
+          </h2>
+        </div>
+        <div class="govuk-notification-banner__content">
+          <p>
+            Do not share your Government Gateway uesr ID and password with anyone else.
+          </p>
+        </div>
+      </div>
+
+      <form method="post" action="offer">
+        <h1 class="govuk-heading-xl">
+          Sign in using Government Gateway
+        </h1>
+
+        {{ govukInput({
+          label: {
+            text: "Government Gateway user ID"
+          },
+          hint: {
+            text: "This could be up to 12 characters"
+          },
+          classes: "govuk-input govuk-input--width-20",
+          id: "ggid",
+          name: "ggid"
+          })
+        }}
+
+        {{ govukInput({
+          label: {
+            text: "Password"
+          },
+          classes: "govuk-input",
+          id: "password",
+          name: "password"
+          })
+        }}
+
+        <div class="govuk-button-group">
+          {{ govukButton({
+            id: 'signin',
+            name: 'signin',
+            href: "terms-and-conds",
+            text: "Sign in"
+          }) }}
+        </div>
+      </form>
+
+      <h2 class="govuk-heading-l">
+        New users of Government Gateway
+      </h2>
+      <p class="govuk-body">
+        <a href="" class="govuk-link">Create sign in details</a>
+      </p>
+
+      <h2 class="govuk-heading-l">
+        Problems signing in
+      </h2>
+      <ul class="govuk-list">
+        <li>
+          <a class="govuk-link" href="#">I have forgotten my password</a>
+        </li>
+        <li>
+          <a class="govuk-link" href="#">I have forgotten my Government Gateway user ID</a>
+        </li>
+        <li>
+          <a class="govuk-link" href="#">I have forgotten my Government Gateway user ID and password</a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends "layouts/2.html" %}
+
+{% block pageTitle %}
+  Home – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block govukHeader %}
+  {{ govukHeader ({
+    homepageUrl: "index"
+  }) }}
+{% endblock %}
+
+{% block content %}
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <form method="post">
+        {{ govukRadios({
+          name: "ggSignIn",
+          fieldset: {
+            legend: {
+              text: "How do you want to sign in?",
+              isPageHeading: true,
+              classes: "govuk-fieldset__legend--xl"
+            }
+          },
+          items: [
+            {
+              value: "oneLogin",
+              text: "Sign in with GOV.UK One Login",
+              hint: {
+                text: "Use your email address and password. If you don’t have a GOV.UK One Login, you can create one."
+              }
+            },
+            {
+              value: "govGateway",
+              text: "Sign in with Government Gateway",
+              hint: {
+                text: "Use your Government Gateway user ID which can be up to 12 characters. You may have a Government
+                    Gateway user ID if you have used other GOV.UK services."
+                }
+            }
+          ]
+        }) }}
+
+        <div class="govuk-button-group">
+          {{ govukButton({
+            id: 'continue',
+            name: 'contine',
+            href: "sign-in",
+            text: "Continue"
+          }) }}
+        </div>
+      </form>
+    </div>
+  </div>
+
+{% endblock %}

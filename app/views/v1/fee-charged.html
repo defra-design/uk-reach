@@ -1,0 +1,45 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Your substances – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds-from-desktop">
+      <span class="govuk-caption-l">
+        Update a registration
+      </span>
+      <h1 class="govuk-heading-l">
+        You will be charged a fee
+      </h1>
+
+      <p class="govuk-body">
+        The Health and Safety Executive (HSE) will charge you a fee for updating your registration.
+        This is because you told us the following reasons for the change:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>new ATRm dossier</li>
+        <li>change of own tonnage band</li>
+      </ul>
+      <p class="govuk-body">
+        Once you have submitted the update, HSE will:
+      </p>
+      <ul class="govuk-list govuk-list--bullet">
+        <li>review your update</li>
+        <li>send you an invoice</li>
+      </ul>
+      <p class="govuk-body">
+        For more information, see <a href="" class="govuk-link">fees and charges (Health and Safety Executive)</a>.
+      </p>
+
+      <form action="fee-charged" method="post">
+        {{ govukButton({
+          text: "Continue"
+        }) }}
+      </form>
+    </div>
+  </div>
+
+{% endblock %}
